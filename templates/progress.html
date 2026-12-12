@@ -5,11 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Techly | AI Academy</title>
 
-  <body>
-    
-  </body>
   <style>
-   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
     body {
       font-family: 'Inter', sans-serif;
@@ -17,10 +14,92 @@
       background-color: #080f25;
       color: white;
     }
-  
+
+    .title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    nav {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      width: 100%;
+      padding: 20px 0;
+      border-bottom: 2px solid white;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+      background-color: white;
+    }
+    nav a:hover {
+      color: white;
+      background-color: black;
+    }
+      
+
+    button {
+      font-family: 'Inter', sans-serif;
+      padding: 14px 24px;
+      border: none;
+      border-radius: 10px;
+      background: #6855ed;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      flex-width: 100%;
+      align-items: center;
+      margin-top: 50px;
+    }
+
+    .features {
+      font-family: 'Inter', sans-serif;
+    }
+  .features ul {
+    display: flex;
+    flex-width: 100%;
+    align-items: center;
+    margin-top: 50px;
+    padding: 10px;
+  }
+  .features ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius;
+    border-radius: 12px;
   </style>
+</head>
+
+<body>
+
+  <div class="title">
+    Techly
+  </div>
+
   <nav>
     <a href="/">AI Academy</a>
     <a href="/lessons">Progress</a>
   </nav>
+
+  <button>
+    Start Your Learning Experience
+  </button>
+
+  <div class="features">
+    <ul>
+      <li>AI Chatbot Tutor</li>
+      <li>Prompt Engineering Simulator</li>
+      <li>AI Image Recognition</li>
+    </ul>
+  </div>
+
+</body>
 </html>
