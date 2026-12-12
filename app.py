@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template("index.html")
+    return "Flask is working!"
 
 @app.route("/lessons")
 def lessons():
