@@ -59,21 +59,25 @@
       margin-top: 50px;
     }
   button:hover {
-    background:
-    .features {
-      font-family: 'Inter', sans-serif;
-      background-image: url(static/logo.svg)
-    }
+    background: white;
+    font-color: black;
+  }
+    
   .features {
     display: flex;
-    align-items: center;
-    .features ul {
+    align-items: center;  
+    font-family: 'Inter', sans-serif;
+    background-image: url(static/logo.svg)
+    }
+   
+  .features ul {
     display: flex;
     flex-width: 100%;
     align-items: center;
     margin-top: 50px;
     padding: 10px;
   }
+    
   .features ul li {
     margin-left: 10px;
     margin-right: 10px;
@@ -83,7 +87,18 @@
     width: 50px;
     height: 100px;
     font-size: 1rem;
+.progress-track {
+  width: 100%;
+  border-radius: 10px;
+  background-color: #e0e0e0;
   }
+.progress-fill {
+  height: 100%;
+  background-color: #4caf50;
+  border-radius: 10px;
+  transition: width 0.3s ease; /* Smoothly animates width changes */
+}
+  
   svg {
     stroke: white;
   }
@@ -107,6 +122,11 @@
   <button>
     Start Your Learning Experience
   </button>
+
+<div class="progress-track">
+  <div class="progress-fill" style="width: 65%;"></div>
+</div>
+
 
   <div class="features">
     <ul>
