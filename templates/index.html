@@ -33,20 +33,22 @@
     }
 
     nav a {
+      font-family: 'Space Grotesk', sans-serif;
       background-color: black;
       color: white;
       text-decoration: none;
       border-radius: 3px;
-      
+      border: white;
     }
     nav a:hover {
       color: black;
       background-color: white;
-      border-radius: 3px;
+      border-radius: 15px;
+      border: black;
     }
 
     button {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Space Grotesk', sans-serif;
       padding: 14px 24px;
       border: none;
       border-radius: 10px;
@@ -76,11 +78,12 @@
     display: flex;
     flex-width: 100%;
     align-items: center;
-    margin-top: 200px;
+    margin-top: 100px;
     padding: 10px;
   }
     
   .features ul li {
+    font-family: 'Space Grotesk', sans-serif;
     margin-left: 10px;
     margin-right: 10px;
     padding: 20px;
@@ -92,7 +95,7 @@
     border-top: #FF00FF;
   }
 .progress-track {
-  width: 100%;
+  width: 100px;
   height: 20px;
   background-color: #e0e0e0;
   border-radius: 10px;
@@ -106,8 +109,11 @@
   border-radius: 10px;
   transition: width 0.3s ease; /* Smoothly animates width changes */
 }
-
-  
+.form {
+  border: white;
+  justify-content: gap-between;
+  align-items: main-start;
+}
   svg {
     stroke: white;
   }
@@ -128,6 +134,7 @@
     <a href="/lessons">Progress</a>
   </nav>
 
+ <div class=form>
   <button>
     Start Your Learning Experience
   </button>
@@ -135,6 +142,7 @@
 <div class="progress-track">
   <div class="progress-fill" style="width: 65%;"></div>
 </div>
+ </div>
 
 
   <div class="features">
