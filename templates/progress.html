@@ -42,50 +42,11 @@
       color: black;
       background-color: white;
     }
-
-    button {
-      font-family: 'Inter', sans-serif;
-      padding: 14px 24px;
-      border: none;
+    .prompt_box {
+      background-color: #D3D3D3;
       border-radius: 10px;
-      background: #8171f0;
-      color: white;
-      font-weight: 600;
-      cursor: pointer;
-      display: flex;
-      flex-width: 100%;
-      align-items: center;
-      margin-top: 50px;
-    }
-  button:hover {
-    background:
-    .features {
-      font-family: 'Inter', sans-serif;
-      background-image: url(static/logo.svg)
-    }
-  .features {
-    display: flex;
-    align-items: center;
-    .features ul {
-    display: flex;
-    flex-width: 100%;
-    align-items: center;
-    margin-top: 50px;
-    padding: 10px;
-  }
-  .features ul li {
-    margin-left: 10px;
-    margin-right: 10px;
-    padding: 20px;
-    border: 2px solid white;
-    border-radius: 5px;
-    width: 50px;
-    height: 100px;
-    font-size: 1rem;
-  }
-  svg {
-    stroke: white;
-  }
+      
+      
   </style>
 </head>
 
@@ -95,25 +56,28 @@
   <div class="title">
     Techly
   </div>
+<div class="lesson">
+  Lesson 1: The Basics
+</div>
 
+
+<dialog id="prompt_box">
+  <form method="dialog">
+  <label for="userInput">Ask AI</label>
+  <input type="text" id="userInput">
+  <div>
+    <button type="submit">Enter</button>
+  </div>
+  </form>
+</dialog>
+  
+  
 
 
   <nav>
     <a href="/">AI Academy</a>
     <a href="/lessons">Progress</a>
   </nav>
-
-  <button>
-    Start Your Learning Experience
-  </button>
-
-  <div class="features">
-    <ul>
-      <li>AI Chatbot Tutor</li>
-      <li>Prompt Engineering Simulator</li>
-      <li>AI Image Recognition</li>
-    </ul>
-  </div>
 
 </body>
 </html>
