@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -32,21 +33,45 @@
     }
 
     nav a {
-      background-color: black;
+      font-family: 'Space Grotesk', sans-serif;
       color: white;
       text-decoration: none;
       border-radius: 3px;
-      
+      border-color: 2px solid white;
+      font-size: 1.5rem;
+      padding: 25px;
     }
     nav a:hover {
       color: black;
       background-color: white;
+      border-radius: 15px;
+      border: black;
     }
-    .prompt_box {
-      background-color: #D3D3D3;
-      border-radius: 10px;
-      
-      
+
+    button {
+      font-family: 'Space Grotesk', sans-serif;
+      padding: 14px 24px;
+      border: white;
+      border-radius: 20px;
+      background: #8171f0;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      flex-width: 100%;
+      align-items: center;
+      margin-top: 50px;
+      margin-bottom: 50px;
+    }
+  button:hover {
+    background: white;
+    color: black;
+  }
+    
+  img.icon {
+  filter: invert(32%) sepia(98%) saturate(2000%) hue-rotate(205deg) brightness(95%) contrast(105%);
+}
+
   </style>
 </head>
 
@@ -56,28 +81,13 @@
   <div class="title">
     Techly
   </div>
-<div class="lesson">
-  Lesson 1: The Basics
-</div>
 
-
-<dialog id="prompt_box">
-  <form method="dialog">
-  <label for="userInput">Ask AI</label>
-  <input type="text" id="userInput">
-  <div>
-    <button type="submit">Enter</button>
-  </div>
-  </form>
-</dialog>
-  
-  
 
 
   <nav>
     <a href="/">AI Academy</a>
     <a href="/lessons">Progress</a>
-  </nav>
+  </nav
 
 </body>
 </html>
