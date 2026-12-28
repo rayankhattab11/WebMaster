@@ -48,11 +48,12 @@
       border: black;
     }
 
-    button {
+    .lesson_button {
       font-family: 'Space Grotesk', sans-serif;
       padding: 14px 24px;
       border: white;
-      border-radius: 20px;
+      border: 2px solid white;
+      border-radius: 50px;
       background: #8171f0;
       color: white;
       font-weight: 600;
@@ -63,12 +64,18 @@
       margin-top: 50px;
       margin-bottom: 50px;
     }
-  button:hover {
+  .lesson_button:hover {
     background: white;
     color: black;
   }
-    
-  img.icon {
+  h1 { 
+    font-family: 'Space Grotesk', sans-serif;
+    font-color: white;
+    display: flex;
+    align-items: center;
+    flex-width: 100%;
+  }
+  img.logo {
   filter: invert(32%) sepia(98%) saturate(2000%) hue-rotate(205deg) brightness(95%) contrast(105%);
 }
 
@@ -88,6 +95,12 @@
     <a href="/">AI Academy</a>
     <a href="/lessons">Progress</a>
   </nav
-
+<div class="lesson_path">
+  <h1>
+    Your Learning Journey
+  </h1>
+  
+  <a class="lesson_button">Lesson 1</a>
+</div>
 </body>
 </html>
