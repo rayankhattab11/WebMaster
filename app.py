@@ -9,3 +9,7 @@ def home():
 @app.route("/lessons")
 def lessons():
     return render_template("progress.html")
+
+@app.route("/lesson1")
+def lesson1():
+    return render_template("lesson1.html")
